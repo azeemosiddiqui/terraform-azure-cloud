@@ -29,4 +29,6 @@ resource "azurerm_resource_group" "rg-block-MAP" {
   name = each.value
   location = "eastus"
   }
+
+
 */
