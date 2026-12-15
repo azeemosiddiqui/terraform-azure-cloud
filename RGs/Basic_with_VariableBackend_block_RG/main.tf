@@ -4,7 +4,7 @@ resource "azurerm_resource_group" "rg-block" {
 }
 
 
-
+###
 /*
 resource "azurerm_resource_group" "rg-block" {
     name = "prod-rg"

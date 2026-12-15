@@ -3,7 +3,7 @@ terraform {
     resource_group_name = "rg1"
     storage_account_name = "storageaccount9211"
     container_name = "container9211"
-    key = "prod/terraform.tfstate"
+    key = "prod/rg/terraform.tfstate"
   }
 }
 

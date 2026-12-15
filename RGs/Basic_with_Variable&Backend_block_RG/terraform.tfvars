@@ -1,2 +1,0 @@
-# rg-name = ""
-# rg-location = ""
