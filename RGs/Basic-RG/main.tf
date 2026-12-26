@@ -17,7 +17,7 @@ provider "azurerm" {
 
 # Resource Block
 resource "azurerm_resource_group" "rg-block" {
-    name = "rg1"
+    name = "rg-ado"
     location = "eastus"
   
 }
