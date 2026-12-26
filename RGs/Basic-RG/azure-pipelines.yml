@@ -1,4 +1,4 @@
-pool: az-agent-pool
+pool: agent-pool1
 trigger:
   branches:
    include:
