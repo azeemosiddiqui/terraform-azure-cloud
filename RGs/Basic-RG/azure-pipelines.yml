@@ -21,7 +21,7 @@ stages:
         command: 'init'
         workingDirectory: '$(System.DefaultWorkingDirectory)/RGs/Basic-RG'
         backendServiceArm: 'azeemsc2'
-        backendAzureRmOverrideSubscriptionID: '253fbf67-7231-402c-a27c-e9bd08e3217c'
+        
         backendAzureRmStorageAccountName: 'storageaccount9211'
         backendAzureRmContainerName: 'container9211'
         backendAzureRmKey: 'prod/ado/rg-ado/terraform.tfstate'
@@ -38,7 +38,7 @@ stages:
         command: 'init'
         workingDirectory: '$(System.DefaultWorkingDirectory)/RGs/Basic-RG'
         backendServiceArm: 'azeemsc2'
-        backendAzureRmOverrideSubscriptionID: '253fbf67-7231-402c-a27c-e9bd08e3217c'
+        
         backendAzureRmStorageAccountName: 'storageaccount9211'
         backendAzureRmContainerName: 'container9211'
         backendAzureRmKey: 'prod/ado/rg-ado/terraform.tfstate'    
@@ -49,7 +49,7 @@ stages:
         command: 'plan'
         workingDirectory: '$(System.DefaultWorkingDirectory)/RGs/Basic-RG'
         environmentServiceNameAzureRM: 'azeemsc2'
-        environmentAzureRmOverrideSubscriptionID: '253fbf67-7231-402c-a27c-e9bd08e3217c'
+        
 
 
 - stage: StageIDAPPLY
@@ -64,7 +64,7 @@ stages:
         command: 'init'
         workingDirectory: '$(System.DefaultWorkingDirectory)/RGs/Basic-RG'
         backendServiceArm: 'azeemsc2'
-        backendAzureRmOverrideSubscriptionID: '253fbf67-7231-402c-a27c-e9bd08e3217c'
+        
         backendAzureRmStorageAccountName: 'storageaccount9211'
         backendAzureRmContainerName: 'container9211'
         backendAzureRmKey: 'prod/ado/rg-ado/terraform.tfstate'
