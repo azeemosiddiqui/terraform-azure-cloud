@@ -26,5 +26,17 @@ stages:
         backendAzureRmContainerName: 'container9211'
         backendAzureRmKey: 'prod/ado/rg-ado/terraform.tfstate'
 
-
+- stage: StageIDPLAN
+  displayName: StageName-Terraform-PLAN
+  jobs:
+  - job: JobIDPLAN
+    displayName: JobName-Terraform-PLAN
+    steps:
+    - task: TerraformTask@5
+      inputs:
+        provider: 'azurerm'
+        command: 'plan'
+        workingDirectory: '$(System.DefaultWorkingDirectory)/RGs/Basic-RG'
+        environmentServiceNameAzureRM: 'azeemsc2'
+        environmentAzureRmOverrideSubscriptionID: '253fbf67-7231-402c-a27c-e9bd08e3217c'
 
