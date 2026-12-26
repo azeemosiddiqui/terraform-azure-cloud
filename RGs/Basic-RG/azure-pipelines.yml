@@ -5,7 +5,7 @@ trigger:
    - main
   paths:
     include:
-    - project1-02Aug26-RG
+    - RGs/Basic-RG/**
 
 
 stages:
